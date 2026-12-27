@@ -2,7 +2,7 @@
 
 Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
 
-[Preprint PDF](Human-skin-H3K9-and-ageing.pdf) · [Editable manuscript](manuscript/Human.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/human-skin-h3k9-ageing/releases/tag/preprint-v1)
+**[Read the paper (PDF)](Genomic%20distance%20and%20window%20selection%20shape%20associations%20between%20H3K9%20reference%20profiles%20and%20methylation%20in%20ageing%20human%20skin.pdf)** · [Zenodo DOI](https://doi.org/10.5281/zenodo.25697276) · [Editable manuscript](manuscript/Human.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/human-skin-h3k9-ageing/releases/tag/preprint-v1.1)
 
 ## Abstract
 
