@@ -1,0 +1,281 @@
+Genomic distance and window selection shape associations between H3K9 reference profiles and methylation in ageing human skin
+epidermal ageing, H3K9me3, H3K9me1, DNA methylation, chromatin, genomic distance
+Does a reference histone profile distinguish age-associated methylation differences across skin collections? We ranked 16,170 intergenic windows by keratinocyte histone signals. In 48 forearm punch biopsies, age group coincided with array row parity. We therefore emphasise 60 forearm blister samples. After slide and position adjustment, the methylation gap between the upper and lower fifths changed by $-0.359$ percentage points per decade for H3K9me3 and $+0.385$ for H3K9me1. The difference of the log signals gave a slope of $-0.414$ (95\% interval $-0.657$ to $-0.171$). Inverse input gave a similar slope. The association was stronger at 3.2–6.4 Mb than at 100–200 kb. At 1–50 kb in blister samples, moving an 11 kb exclusion within a fixed span changed the mean slope from $+0.045$ to $-0.026$ points per decade per rank unit. The distant estimate changed by less than 0.005. The balance slope in forehead epidermis was uncertain ($-0.312$, $-0.706$ to 0.081). In 322 abdominal whole-skin biopsies the estimate was near zero (0.002, $-0.117$ to 0.121). Restricting age range reduced precision. Requiring 100 kb clearance from genes left 70 high-balance windows and no low-balance windows on the shared panel. Both groups survived on a grid sampled independently of array probes. Restricting analysis to apparently quiet regions changes which chromatin environments can be compared.
+
+# Introduction
+
+DNA methylation in human skin varies with age, anatomical site and long-term exposure to sunlight.[@gron vandiver] In ageing epidermis, the loss of methylation patterning accompanies changes in transcriptional connectivity.[@borm] Methylation profiles can also predict a donor's age.[@furt shore] How are the underlying changes distributed along chromosomes? If two regions in the same skin sample differ in their chromatin environment, does the methylation gap between them widen or narrow with donor age?
+
+The answer may depend on which regions remain available for comparison. Monomethylation and trimethylation of histone H3 lysine 9 (H3K9me1 and H3K9me3) have distinct genomic distributions.[@barski] In human T cells, even gene deserts differ in their histone profiles from other intergenic regions.[@rosenfeld] Excluding genes to limit the contribution of local transcription also selects regions that differ in replication timing and DNA methylation.[@suzuki] CpG density and replication history can further influence methylation loss.[@zhou endicott universal] Restricting a study to apparently quiet DNA could therefore remove one of the chromatin environments needed to estimate an age association.
+
+For neighbouring sites a second difficulty arises. When histone measurements span much of the same DNA, the difference between sites can depend disproportionately on the small segments sampled at only one site. Here we rank intergenic windows by the balance of H3K9me3 and H3K9me1 in reference keratinocytes and compare methylation across these windows in forearm, forehead and abdominal skin. In forearm blister samples, moving an 11 kb exclusion within a fixed span reverses the short-range estimate while leaving the distant estimate nearly unchanged. Increasing the required distance from genes to 100 kb eliminates the entire low-balance group on the shared probe panel.
+
+# Results
+
+## Selecting reference profiles in a paired-site study
+
+We began with 78 skin methylation profiles from Vandiver and colleagues (GSE51954). We used reference chromatin from normal human epidermal keratinocytes (NHEK) to rank 16,170 low-activity windows. Each window was at least 10 kb from an annotated gene, was outside blacklisted or ambiguous sequence, contained at least three CpGs and met a reference chromatin-state filter. The measurements used for ranking were external to the donors.
+
+For a given ranking we calculated the high-minus-low difference in mean methylation between the upper and lower fifths of windows. We call this the gap. In the paired-site data we first subtracted the exposed-site gap from the protected-site gap within each donor and then compared older and younger groups. A positive estimate means that the protected-minus-exposed difference in the gap is larger in older donors. It need not imply a longitudinal change.
+
+A five-mark score fitted to mouse epidermal ageing gave an estimate of 1.55 percentage points (pp) in epidermis and 0.05 pp in dermis. The paired difference between layers was 1.54 pp in 18 donors ($P=0.00530$). The epidermal estimate was 1.50 pp after exclusion of 224 previously reported blocks and an additional 500 kb on each side.[@vandiver] A simple inverse average of the five mark ranks gave 1.89 pp before exclusion, and inverse sequencing input alone gave 1.71 pp. This argues against special predictive value for the fitted coefficients.
+
+Among twelve reference histone tracks, H3K9me3 gave an epidermal estimate of $+2.04$ pp and H3K9me1 gave $-1.86$ pp. The corresponding maximum-statistic probabilities across these twelve tracks were 0.0197 and 0.0111. The difference of their transformed signals, termed the H3K9 balance below, gave 2.17 pp (donor bootstrap interval 1.04–3.22). The estimate in dermis was 0.09 pp. Among paired donors the layer difference was 2.13 pp ($P=0.00772$). The balance is a difference between two reference measurements. It is not a biochemical fraction of histones carrying either modification.
+
+The five-mark estimate was 2.50 pp at windows with 3–10 reference CpGs and 0.82 pp above ten. We took forward the five-mark gap, both individual H3K9 gaps and the low-minus-high density contrast. The site and layer comparisons were exploratory. Specimen labels in the original records complicate pairing, so the main external test uses only age and individual epidermal samples.
+
+## An independent test exposes a positional confound
+
+The independent E-MTAB-4385 study contains two series from female volunteers. We reconstructed the eligible measurements from all 216 raw intensity files. The first series contains 48 punch biopsies from younger and older volunteers. The second contains 60 suction blister roofs with a wider distribution of intermediate ages.[@borm] All came from the outer forearm. These specimens allow an age comparison at one site. They cannot replicate a paired comparison between anatomical sites or skin layers.
+
+The array layout revealed a problem (Fig.~\ref{fig:H1}a). On all four punch-biopsy slides, rows 1, 3 and 5 contained only younger donors and rows 2, 4 and 6 only older donors. A row effect could therefore reproduce a difference between age groups.[@position] The five blister slides had a different layout. We report the planned within-slide estimates, examine each series separately and give particular weight to the blister analysis with adjustment for all twelve array positions. A model fitted to the punch series alone cannot separate a binary age group effect from row parity.
+
+!H1 \textbf{Donor age, array layout and the H3K9 methylation gap.} \textbf{a,} Rows are slides ordered by identifier within the punch (P) and blister (B) series. Columns identify the six physical array rows and columns A and B. Cells show age in years rounded for display. Odd and even rows separate the two age groups on every punch slide. \textbf{b,c,} Each point is a donor. The gap is mean methylation in the upper fifth of H3K9 balance minus that in the lower fifth, in percentage points (pp). We centred age and gap within each slide. Lines use unrounded ages and adjust for slide alone. Some points overlap.
+
+## Opposite associations with H3K9me3 and H3K9me1 recur in outer forearm
+
+Across the 108 donors the high-minus-low gap decreased by 0.374 pp per decade for H3K9me3 (95\% interval $-0.465$ to $-0.282$) and increased by 0.351 for H3K9me1 (0.261–0.442). The five-mark gap decreased by 0.281 pp per decade. Its slopes were $-0.464$ and $-0.128$ in the lower- and higher-density strata. The difference was $-0.336$ pp per decade. All four estimates had the anticipated direction in each series (Fig.~\ref{fig:H2}).
+
+For the 60 blister samples, within-slide age permutations gave maximum-statistic probabilities of 0.00014 for the five-mark score, 0.00044 for H3K9me3, 0.00012 for H3K9me1 and 0.0271 for density. Adding position terms left the two H3K9 estimates at $-0.359$ and $+0.385$ pp per decade. The density contrast became less precise (Table~\ref{tab:age}). Age permutation within slide is informative only under exchangeability of the positions, a particularly strong assumption in the punch series.
+
+!H2 \textbf{Age slopes for four external comparisons and four benchmarks.} For each row, circles show punch biopsies ($n=48$), squares and triangles the same blister donors ($n=60$). All models include slide effects. Triangles add 11 position indicators. Lines are pointwise 95\% HC3 intervals over donors. Above the divider, the density contrast subtracts the five-mark gap at more than ten CpGs from that at 3–10. Below it, H3K9 balance is the difference of normalised H3K9me3 and H3K9me1 log signals. Equal weights reverse the mean of five standardised ranks. Low input reverses input rank. The final row uses 571 matched pairs.
+
+\begin{table}[!htbp]
+\centering
+\caption{Age slopes in the blister series. All values are percentage points per decade. The right pair of columns adds a common effect for each array position to the five slide intercepts. Parentheses give 95\% HC3 intervals. The last three comparisons are secondary.}
+\label{tab:age}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Slide adjusted}&\multicolumn{2}{c}{Slide and position adjusted}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Ranking & Slope & Interval & Slope & Interval\\
+\midrule
+Five marks & $-0.302$ & $(-0.440,-0.164)$ & $-0.311$ & $(-0.519,-0.102)$\\
+H3K9me3 & $-0.366$ & $(-0.531,-0.202)$ & $-0.359$ & $(-0.585,-0.134)$\\
+H3K9me1 & 0.375 & $(0.219,0.532)$ & 0.385 & $(0.144,0.625)$\\
+Density contrast & $-0.336$ & $(-0.587,-0.086)$ & $-0.277$ & $(-0.565,0.012)$\\
+\midrule
+H3K9 balance & $-0.413$ & $(-0.582,-0.245)$ & $-0.414$ & $(-0.657,-0.171)$\\
+Matched five marks & $-0.161$ & $(-0.260,-0.062)$ & $-0.156$ & $(-0.292,-0.020)$\\
+Balance minus low input & $-0.050$ & $(-0.096,-0.003)$ & $-0.058$ & $(-0.143,0.028)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+## How much information is specific to the marks?
+
+The H3K9 balance slope was $-0.407$ pp per decade overall ($-0.504$ to $-0.311$). Omitting individual donors from the slide-adjusted fits (Fig.~\ref{fig:H1}b,c) gave $-0.424$ to $-0.364$ for punch and $-0.441$ to $-0.386$ for blister samples. Omitting one slide at a time gave $-0.426$ to $-0.384$ overall and $-0.458$ to $-0.343$ for position-adjusted blister samples. Inverse input gave $-0.382$ overall. The balance minus inverse input slope was $-0.026$ ($-0.054$ to 0.003) overall and $-0.058$ ($-0.143$ to 0.028) in position-adjusted blister samples. In the latter the balance slope was more negative than the mouse-derived score by 0.103 pp per decade (0.010–0.197). These gaps do not measure individual age prediction accuracy.
+
+Subtracting the two log signals cancels their shared input term algebraically. It does not remove a correlation between their difference and input recovery. We therefore also fitted window-level regressions within each donor, adjusting for input, sequence composition, probe mix, surrounding genes, chromosome and methylation from separate young reference samples. We then tested how the resulting coefficients varied with age. In the model containing both individual mark ranks, the overall slopes were $-0.102$ pp per decade per standard deviation of H3K9me3 rank and $+0.029$ for H3K9me1. In position-adjusted blister samples the corresponding estimates were $-0.095$ ($-0.155$ to $-0.035$) and $+0.044$ ($-0.017$ to 0.105). The opposing marginal associations do not provide equally strong evidence for two independent effects.
+
+In a joint model containing the balance, the five-mark score and their interactions with CpG density, the slope for balance in the higher-density stratum was $-0.129$ pp per decade per standard deviation of rank. It was $-0.133$ among windows with only type II probes, $-0.104$ outside the published blocks plus 500 kb and $-0.084$ in reference state 15 alone. Replacing the five-mark predictor with the other ten histone tracks gave $-0.095$. Such conditional estimates depend on correlated predictors and their functional forms.
+
+## The same kilobase can give different answers with different probes
+
+The five-mark slope was $-0.018$ pp per decade with type I probes alone and $-0.323$ with type II. The designs sample different genomic locations.[@arrays minfi] In particular, type I probes supplied only 21 high-score and 23 low-score windows in the lower-density stratum. With type II alone the density contrast was $-0.284$ ($-0.378$ to $-0.191$).
+
+We therefore compared the two designs in the same 2,027 kilobases containing both. The five-mark slope was $+0.060$ for type I and $-0.072$ for type II. Their within-person difference was 0.132 (0.089–0.175). By contrast, the H3K9me3 slopes were $-0.427$ and $-0.424$, with a difference of $-0.003$ ($-0.043$ to 0.036). For the balance the slopes were $-0.428$ and $-0.382$, a paired difference of $-0.046$ ($-0.087$ to $-0.004$, Fig.~\ref{fig:H3}a,b). Different probes within a window still interrogate different CpGs. This comparison removes a difference in the kilobases sampled but leaves both probe chemistry and within-window sequence as explanations.
+
+!H3 \textbf{How much do age slopes differ between probe designs?} \textbf{a,} Within-slide slopes in 108 donors for the same 2,027 windows containing both probe designs. The designs assay different CpGs. Fixed reference fifths retained 434 high and 601 low windows for five marks, 699 and 201 for H3K9me3, 522 and 459 for H3K9me1 and 607 and 299 for H3K9 balance. \textbf{b,} Age slope of the within-donor difference between designs, on a separate scale. \textbf{c,} H3K9 balance using each method’s eligible windows. Counts give windows above and below the fixed cutoffs. Raw signal retains the offset of 100. No offset retains signal correction. The strict filter retained 17,293 probes. All bars show pointwise 95\% HC3 intervals.
+
+The H3K9 balance slope was $-0.403$ from raw intensities, $-0.404$ after stringent probe filters and $-0.345$ after adjustment for slide and technical summaries. The total log intensity difference had a slope of 0.00059 per decade ($-0.00169$ to 0.00286). An absence of a comparable trend in total intensity cannot exclude dye-specific or locus-specific bias.
+
+
+## Distance changes what the reference signal predicts
+
+We next asked how far apart two windows had to be for the relationship to appear. Within a chromosome, each standard deviation of H3K9 balance rank corresponded to a $-0.150$ pp per decade age slope. Subtracting the local mean in each 250 kb block gave $-0.002$ ($-0.018$ to 0.014). Shifting the origin by half a block gave $-0.024$. Only 6.1\% of the original variation in rank remained after centring on the unshifted blocks. The difference in estimates could reflect the restriction of variation as well as a change in biology.
+
+A direct comparison of pairs avoids assigning positions to a block grid. For the 32,470 pairs separated by 100–200 kb, the age slope of the within-donor methylation difference per unit of rank difference was $-0.063$ pp per decade. For 309,807 pairs at 3.2–6.4 Mb it was $-0.154$. Their paired difference was $-0.091$ ($-0.122$ to $-0.060$). In position-adjusted blister samples the difference was $-0.082$ ($-0.153$ to $-0.011$). In exposed epidermis from the first study, the corresponding older-minus-younger estimates were $-0.389$ and $-1.054$ pp per rank unit. The latter comparison uses age groups, so its magnitude cannot be compared directly with a per-decade estimate.
+
+The nearest pairs gave the opposite sign (Fig.~\ref{fig:H4}a). At 1–50 kb, the combined estimate was $+0.053$ (0.021–0.085). The value ranged from 0.026 to 0.082 when omitting one chromosome at a time. In the blister series alone the estimate after position adjustment was 0.045 ($-0.013$ to 0.103). An anatomical or molecular boundary at 50 or 100 kb would be a premature interpretation. At these distances a window may lie inside the chromatin measurement of its neighbour.
+
+We returned to the original signal tracks and recomputed the reference ranking with a series of radii, holding the pairs fixed. Keeping the exclusion of the central 5 kb on either side, the 1–50 kb slope moved from $-0.034$ at a 10 kb outer radius to $+0.053$ at 50 kb. Including the centre at a radius of 50 kb gave $+0.041$. In contrast, the 3.2–6.4 Mb slope remained negative across all five outer radii (Fig.~\ref{fig:H4}b). The radius determines how much of a shared signal cancels when comparing two neighbours. It also changes measurement precision. We cannot assign the local reversal to a unique cause.
+
+## Moving the gap in the reference measurement
+
+We then held the outer radius at 50 kb and varied only the position of the 11 excluded bins. Every calculation used 90 bins, the same donors and the same pairs. In the 60 blister samples, the slope at 1–50 kb was $+0.045$ with the central exclusion and averaged $-0.026$ across the 70 positions that left the centre fully included. The paired difference was $+0.071$ pp per decade per rank unit (0.016–0.126). It ranged from 0.052 to 0.091 on deleting one autosome's pairs at a time. At 3.2–6.4 Mb the corresponding estimates were $-0.155$ and $-0.160$, a difference of $+0.0048$ (0.0020–0.0076). Thus the position of the exclusion mattered at both distances, with a much larger change for close pairs.
+
+An algebraic check helps explain the sensitivity. For each pair we split its rank difference into contributions from the full 101 bins and the subtraction of the central 11 bins, keeping the original denominator (Methods). In blister samples the two contributions to the close-pair slope were $-0.019$ and $+0.064$. At 3.2–6.4 Mb they were $-0.178$ and $+0.023$. These are components of the original estimate. Only reranking after moving the exclusion measures how the estimate changes under a different design.
+
+!H4 \textbf{Pair separation and reference radius affect age slopes differently.} \textbf{a,} Within each donor, we regressed methylation differences on H3K9 balance rank differences using signal 6–50 kb from each centre. One rank unit is $1/\sqrt{12}$ of the fractional rank range. Points show the age slope of these donor coefficients in percentage points (pp) per decade per rank unit. Intervals include the lower distance limit and exclude the upper. Both series adjust for slide, with position added for blister roofs. \textbf{b,} We held 43,910 close pairs and 309,807 distant pairs fixed and reranked windows using signal from 6 kb to each indicated radius. Lines connect five tested radii in 108 donors with slide adjustment. All bars give pointwise 95\% HC3 intervals.
+
+## A neighbouring window can enter the reference measurement
+
+For a pair 20 kb apart, each window lies inside the other's 6–50 kb measurement band and outside its own. We removed the neighbour's central kilobase and the five bins on each side wherever they overlapped the band. As a control, we removed the same number of bins on the opposite side of the focal window. The slope for 1–50 kb pairs was $+0.038$ after removing the neighbour and $+0.077$ after the reflected removal. The paired difference was $-0.038$ ($-0.064$ to $-0.013$).
+
+Two details limit this interpretation. First, the change from the original measurement to the neighbour exclusion was only $-0.015$ ($-0.033$ to 0.003). Second, removing two flanking bins on each side instead of five reversed the difference between the two masks to $+0.018$ (0.002–0.034). The smaller-mask difference was close to zero using log signal instead of ranks. Including a neighbour contributes to the geometry of the measurement, but the result gives no stable estimate of a neighbour's biological influence.
+
+## How far does the forearm result generalise?
+
+We next fixed the reference scores and examined two additional public studies. Rodríguez-Paredes and colleagues collected forehead epidermis with adhesive tapes.[@tapelift] Their main dataset provided 89 quality-controlled profiles. Six were the sole eligible observations on their respective slides. Among the 83 informative donors, the H3K9 balance gap decreased by 0.312 pp per decade after adjustment for slide and sex (95\% interval $-0.706$ to $+0.081$, Fig.~\ref{fig:H5}). The interval includes both the forearm estimate and zero. Adding position terms gave $-0.215$ ($-0.638$ to 0.208). Restricting to the original investigators’ high-confidence probe set gave $-0.310$ ($-0.705$ to 0.085). The 19 additional validation profiles gave an imprecise estimate of $-0.547$ ($-1.770$ to 0.676).
+
+!H5 \textbf{The association varies across skin collections.} \textbf{a,} Age slope of mean methylation in high versus low H3K9 balance windows in each series. Parentheses after names give the number of people contributing to the fit. All models include slide, with position for forearm blister and abdominal skin and sex for both forehead series. Bars show pointwise 95\% intervals using HC3 or family-clustered uncertainty for abdominal skin. \textbf{b,c,} Each point is one person after removing the fitted effects of these covariates from both age and methylation gap. Lines show the resulting age slopes. The two panels have common axes. Collection site, sampled tissue, age distribution and processing vary together across studies.
+
+The second study comprised abdominal whole-skin biopsies from 322 women.[@roos] The corresponding estimate was $+0.002$ pp per decade ($-0.117$ to 0.121) with family-clustered uncertainty. Using the deposited values before normalisation gave $+0.003$ ($-0.101$ to 0.107). The near-zero result also persisted after retaining one sample per family identifier ($-0.022$, $-0.212$ to 0.169). As a positive control we tested a CpG at \emph{ELOVL2} previously associated with age.[@bacalini] Its methylation increased by 2.58 pp per decade (1.90–3.26) in the same whole-skin profiles and by 5.95 (4.19–7.71) in the main forehead series.
+
+Restricting all series to the same 10,387 probe identifiers in 7,401 windows gave slopes of $-0.356$ for forearm blister, $-0.312$ for the main forehead series and $+0.004$ for abdominal skin. The difference between blister and abdominal slopes was $-0.360$ pp per decade ($-0.615$ to $-0.104$). Restricting further to women aged 39–76 left only 38 informative blister profiles and 316 abdominal samples. Their slopes were $-0.018$ ($-0.529$ to 0.492) and $+0.028$ ($-0.097$ to 0.153). The corresponding difference was $-0.046$ ($-0.570$ to 0.477). Only 13 forehead profiles remained informative. Probe coverage alone therefore seems insufficient to explain the difference. We cannot separate tissue composition from age range, exposure history, body site or study design.
+
+After adjustment for H3K9me1 and regional covariates on shared windows, the H3K9me3 gradient was $-0.118$ pp per decade per standard deviation of rank in blister epidermis ($-0.181$ to $-0.056$), $-0.092$ in the main forehead series ($-0.179$ to $-0.005$) and $+0.006$ in abdominal skin ($-0.015$ to 0.027). The corresponding H3K9me1 estimates were 0.003, 0.014 and 0.001, all with intervals spanning zero. These exploratory intervals are unadjusted for multiple comparisons.
+
+The contrast between pairs at 3.2–6.4 Mb and 100–200 kb also weakened. It was $-0.026$ ($-0.161$ to 0.109) in the main forehead series and $-0.038$ ($-0.097$ to 0.020) in abdominal skin. The corresponding 5 kb neighbour-minus-reflected mask differences were $+0.002$ and $+0.018$, with both intervals including zero. The forearm results warrant further testing before they are used as general features of epidermal ageing.
+
+The sign change upon moving the central exclusion occurred only in the blister series among the six comparisons (Fig.~\ref{fig:Hshift}). In the pooled forearm series the close-pair slope fell from 0.053 to 0.022. The centre-minus-displaced difference was 0.004 ($-0.074$ to 0.082) in the main forehead series and $-0.011$ ($-0.031$ to 0.010) in abdominal skin. Even in blister samples the central position gave neither the largest nor the smallest estimate.
+
+!Hshift \textbf{Moving the exclusion while holding its width fixed.} \textbf{a,} Each offset removes 11 consecutive bins from a fixed 101 kb span. Points mark the original exclusion. Grey shading marks overlap with it. Dashed lines give the mean slope across all 70 non-overlapping offsets. Positive offsets follow increasing genomic coordinates. \textbf{b,} Paired change in slope in the units of \textbf{a}, for 1–50 kb (circles) and 3.2–6.4 Mb (squares). Counts give informative samples. The pooled series combines the two forearm groups. Additional refers to the second forehead series. Bars show pointwise 95\% HC3 intervals or family-clustered intervals in abdominal skin. Offsets share observations.
+
+## A larger gap from genes removes one comparison group faster
+
+What do we lose by moving farther from genes? All 7,401 shared windows were at least 10 kb from genes and 2,913 lay entirely in a quiescent reference state. Excluding selected peaks and regions near ambiguous or blacklisted sequence left 1,666 strict windows.
+
+At 50 kb, 579 windows remained. Retention was 168/331 (50.8\%) in the upper fifth of H3K9 balance and 21/241 (8.7\%) in the lower fifth (Fig.~\ref{fig:H6}a). The ratio was 5.82 (5.03–7.18 on omitting one autosome at a time). Of 18 autosomes with both groups initially, 17 favoured the upper group and one tied. Only seven retained both. H3K9me1 showed the opposite pattern, with only seven of 192 upper-fifth windows remaining.
+
+The imbalance was also present on the full array panel (ratio 4.27) and on a separate autosomal grid without any probe requirement (3.54). In the latter calculation we defined fifths on the eligible grid itself. Applying the array thresholds instead gave 6.14. These comparisons use the same reference chromatin tracks.
+
+Median distance to a gene was 50.8 kb in the upper group and 18.9 kb in the lower group. At 100 kb the shared panel retained 70 upper and no lower windows, leaving the age contrast undefined (Table~\ref{tab:clearance}). The separate grid retained 47 lower windows and the full array nine. Each of the nine had one probe. The forehead validation matrix listed none. Its rows matched the published high-confidence list exactly.[@tapelift] The main forehead matrix listed six, observed in 12 to 69 of 89 donors, below the 95\% requirement. Seven had complete data in all 322 abdominal samples.
+
+\begin{table}[!htbp]
+\centering
+\caption{How many strict windows remain in each H3K9 balance group? Distance is the minimum permitted gap to an annotated gene body. The shared and full panels use the same thresholds from the original 16,170 windows. The separate grid uses its own thresholds from 12,372 eligible windows. Group definitions are held fixed down each column.}
+\label{tab:clearance}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+&\multicolumn{2}{c}{Shared probes}&\multicolumn{2}{c}{Full array panel}&\multicolumn{2}{c}{Separate grid}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Gap (kb) & Upper & Lower & Upper & Lower & Upper & Lower\\
+\midrule
+10 & 331 & 241 & 1,109 & 634 & 1,542 & 857\\
+20 & 274 & 115 & 926 & 319 & 1,334 & 484\\
+30 & 227 & 64 & 786 & 173 & 1,157 & 307\\
+40 & 195 & 33 & 659 & 107 & 1,006 & 200\\
+50 & 168 & 21 & 560 & 75 & 880 & 138\\
+75 & 106 & 5 & 372 & 22 & 618 & 68\\
+100 & 70 & 0 & 250 & 9 & 447 & 47\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+!H6 \textbf{Selection of regions distant from genes.} \textbf{a,} Each symbol gives the percentage of strict windows retained after increasing gene clearance from 10 to 50 kb. Numbers give retained and starting counts. The first three rows use the shared probe panel. The next two change the sampling grid. The last two use shared windows and recompute H3K9 balance after removing gene-overlapping bins or their reflections. \textbf{b,} Age slopes of the high-minus-low gap for nested restrictions, with window counts on the right. Model adjustments and donors match Fig.~\ref{fig:H5}. Pointwise 95\% intervals describe variation among donors or families conditional on the windows. The subsets overlap.
+
+\FloatBarrier
+Genes can contribute directly to the histone signal measured 6–50 kb away. We omitted every bin overlapping a gene, recalculated the balance and defined the fifths again. The retention ratio on common probes fell to 4.39. Removing the same number of bins on the opposite side gave 7.15. Masking genes therefore reduced the imbalance without eliminating it. In blister epidermis the two masks gave similar age slopes ($-0.341$ and $-0.345$ pp per decade, paired difference 0.004, $-0.011$ to 0.019).
+
+Using the original ranking, the blister slope was $-0.355$ on the strict panel and $-0.253$ after the 50 kb exclusion (Fig.~\ref{fig:H6}b). The paired change was 0.102 ($-0.003$ to 0.207). The most restrictive estimate ranged from $-0.356$ to $-0.185$ on omitting one autosome. The imbalance in which windows remain is clearer than any change in the age association itself.
+
+Matching strict windows on chromosome and gene distance (within 5 kb) gave 110 pairs and a blister slope of $-0.337$ pp per decade ($-0.681$ to 0.008), a change of 0.018 ($-0.077$ to 0.113). Ranking by inverse input yielded $-0.436$ in 107 matched pairs. The paired difference of 0.099 ($-0.048$ to 0.246) left little evidence of specificity to H3K9.
+
+# Discussion
+
+The forearm studies identify opposite age gradients for two H3K9 reference marks. Across the new collections, the strongest constraint on interpretation comes from whole skin. Its interval excludes a slope of the magnitude estimated in forearm epidermis, including when we restrict all cohorts to the same CpGs. Yet the forearm estimate becomes imprecise over the narrower age range available for the abdominal comparison. The pattern could arise from an early-adult difference, from cellular composition, from cumulative exposures or from differences between studies. These possibilities make different predictions for a study that measures multiple layers and sites within the same people.
+
+The most informative negative control was sequencing input. An inverse input ranking produced almost the same marginal age slope as the H3K9 balance. Input may capture sequence composition, accessibility to fragmentation, mappability and broad genomic environment. A purely technical control can consequently contain biological information. Conversely, ChIP enrichment adjusted by input can retain technical variation. The association of the balance with methylation after conditioning on input addresses a different question from the paired comparison of the two unadjusted rankings. The first asks whether residual differences between windows remain informative. The second asks whether the two rankings produce gaps of different sizes. These results can coexist.
+
+The spatial result suggests a specific risk when interpreting histone maps. For two very close windows, most bases used to measure surrounding chromatin may be shared. Subtraction cancels much of this common signal. The remaining information comes disproportionately from the edges of the averaging intervals and from small differences near their centres. Because methylation itself is spatially correlated, changing the radius can alter an association even when every donor and central CpG stays the same.[@long multi] In these data a short-range sign reversal is a poor basis for proposing local antagonism between DNA methylation and H3K9 methylation.
+
+The stronger association in CpG-poor windows is consistent with susceptibility of isolated CpGs in late-replicating domains.[@zhou endicott] The weaker position-adjusted density estimate, sparse type I coverage in this stratum and the selection of a cutoff in the discovery study all temper that interpretation. The apparent opposition of the two H3K9 marks also weakens when tested jointly. The H3K9me3 dependence of epidermal development in mice raises a separate question about how those domains arise.[@bai] Other forms of chromatin change, including the reported rise in epidermal H2A.J with age, are beyond the reference panel used here.[@h2aj] Independent quantitative profiles of both marks, total H3 and replication timing in the same specimens would distinguish changes in relative occupancy from the static architecture of a domain. A joint reference from other cells cannot do so.[@chiprx]
+
+Kaur and colleagues found preferential detection loss in quiescent and heterochromatic regions at low DNA input.[@kaur] Here the imbalance also appears on a grid sampled without probes. Gene distance changes the composition of the groups before an assay determines which windows remain measurable. The validation matrix inherits probe selection from the main series. Its missing rows cannot independently confirm detection failure. Redefining fifths after filtering would hide the loss by changing the comparison.
+
+None of these cohorts measures ageing within the same person over time. The outer-forearm result could include cumulative environmental effects, shifts in cellular composition or birth-cohort differences. Only the discovery study supplies paired sites and layers. Reanalysis of a second paired collection, such as that described by Furtak and colleagues, would test whether the original interaction extends to other anatomical contrasts.[@furt] Whole-skin measurements would still leave layer specificity unresolved. Isolating the layers at each site would allow a direct estimate of the age-by-site difference in each layer.
+
+# Methods
+
+## Study sequence and materials
+
+We reanalysed public data without collecting new specimens. The exploratory stage used Vandiver and colleagues’ GSE51954 and GSE52972.[@vandiver] We recorded the four directional comparisons before extracting the external array outcomes. The record is a local analysis plan. It followed analysis of the discovery data and is not a public preregistration. The combined H3K9 ranking was already examined during discovery. The array-position, continuous regression, common-window, distance and radius analyses followed inspection of the design or results.
+
+E-MTAB-4385 provides 108 samples from women, each with a green and a red IDAT file.[@borm] The 48 records on the four slides with identifiers beginning 891869 match the published punch series by age range and group counts. The remaining 60 records with identifiers beginning 100068 match the blister series. We inferred these designations from that correspondence. Ages in the deposited metadata ranged from 18 to 78 and 21.9 to 76 years, respectively. We retained all donors and used the recorded ages, including decimal values. We did not combine samples from the independent studies in one regression.
+
+## Coordinates and chromatin measurements
+
+We used GPL13534 build 37 coordinates, retained unique autosomal CpG positions and grouped probes in fixed hg19 kilobases. We excluded intervals containing ambiguous sequence or blacklist overlap, required at least 10 kb from GENCODE v19 gene bodies and retained only intervals containing three or more reference CpGs. Every base had to lie in the union of states 9, 13, 14 and 15 in the E127 15-state Roadmap segmentation.[@gencode black roadmap] Selection on chromatin state constrains the sampled genomic environments. These criteria cannot prove transcriptional inactivity. Of 23,345 eligible probes, 23,293 had complete discovery measurements and formed the fixed panel.
+
+We used the Broad Institute ENCODE NHEK reference tracks on hg19.[@encode] For each mark $m$, $s_m$ is the mean over the 90 one-kilobase bins at offsets 6 through 50 on either side. The denominator $\mu_m$ is its mean on a separate human autosomal reference grid, sampled one kilobase per 50 kb before the array comparisons. Uncovered signal was set to zero. We calculated
+\[
+ L_m=\log_2(0.1+s_m/\mu_m),\qquad R_m=L_m-L_{\rm input},
+ \qquad K=R_{\rm H3K9me3}-R_{\rm H3K9me1}.
+\]
+Thus $K$ equals the difference of the two $L$ values. Reference tracks were generated with different antibodies and their scales are arbitrary. A high $K$ ranks one location relative to others. It does not imply that trimethylated histones outnumber monomethylated histones.
+
+The five-mark reference used young-minus-old tail epidermal MML in the mouse age series, with ridge penalty 10 on standardised ranks.[@camacho] We used mouse H3K27me3, H3K4me3, H3K27ac, H3K4me1 and H2A.Z from GSE289856, GSE294069 and GSE300003.[@bmal cowley] Coefficients in this order were $-0.00951$, $+0.00131$, $-0.00355$, $-0.00526$ and $-0.00197$. Human standardised ranks were calculated within the panel without using age. We transferred coefficients, not orthologous sites. Neither of the two H3K9 marks enters the five-mark predictor.
+
+## Discovery contrasts
+
+For each donor and site we averaged beta values within window and then averaged windows equally within each extreme fifth. We linked protected and exposed records by reported age, age group and sex, resolving ties by accession order within layer and site. This gave eight younger and ten older epidermal pairs and twenty dermal pairs. Some suffixes in the deposited records disagree across sites. Excluding ambiguous groups left the five-mark epidermal estimate at 1.61 pp in fifteen pairs. The layer difference used only records linked across both layers. These links remain inferred. Site contrasts also conflate anatomy and exposure history.
+
+We enumerated age-label allocations within a layer and resampled donors within age groups 10,000 times for percentile intervals. For the individual histone screen, we divided each of twelve statistics by its permutation standard deviation and compared its absolute value with the maximum across the twelve tracks. The separate H3K9 balance and density analyses were exploratory. We used the original study’s 224 blocks for the spatial exclusion test.
+
+The matched five-mark comparison used 571 pairs selected without replacement from the original extreme fifths. Maximum absolute differences were 0.045 in GC fraction, two CpGs, 0.26 in isolated WCGW fraction, 0.17 in surrounding gene fraction, 0.085 in input, 0.28 in type I fraction and 0.025 in prior methylation. Prior methylation was the mean published smoothed estimate in three young protected-site sequencing profiles, with at least three reported CpGs per window.[@smooth] We used matrix labels. Some GEO tissue and exposure descriptions in GSE52972 conflict with the series or matrix, which limits interpretation of this covariate. Pairs were selected by scaled distance and pruned to absolute standardised mean differences below 0.05.
+
+## Reconstruction from individual array files
+
+For each donor we read the IDAT address, intensity and bead-count fields, verified probe designs against the 450K v3 address manifest and aligned the two channels by address. For type I, methylated and unmethylated measurements use addresses B and A in the designated colour. For type II, they use green and red at address A.[@minfi] We used an explicit per-channel transformation so that the effect of changing it could be examined. For intensity $I$, let $b$ be the median of 613 negative controls and $c$ the mean of the 93 relevant normalisation controls in that channel. We used
+\[
+ I^*=6000\,\frac{\max(I-b,1)}{c-b},\qquad
+ \beta=\frac{M^*}{M^*+U^*+100}.
+\]
+We also used raw intensities with offset 100, corrected intensities without offset and within-sample ranks. We kept the original window cutoffs when restricting the probes. The strict filter excluded flagged polymorphic probes, three coordinates that differed between manifest versions, probes with fewer than three beads in any required measurement and probes whose summed intensity failed to exceed the sum of channel-specific 99th percentiles of negative controls in every sample. Total intensity used $\log_2(M^*+U^*)$.
+
+## Additional public cohorts
+
+After inspecting the forearm results we recorded the outcomes and eligibility rules for GSE304036 and GSE90124 in a local follow-up plan. The main outcome was the H3K9 balance gap in forehead epidermis. We analysed two secondary reference marks, the five-mark score, the density and input comparisons, and the contrast between 3.2–6.4 Mb and 100–200 kb. We report the complete results in the accompanying tables. The quality, age-restriction and neighbour-mask checks are exploratory. We applied no common significance threshold to these checks.
+
+For GSE304036, we used the processed EPIC v2 beta matrices. We verified age, sex, slide and position against the investigators' Supplementary Tables 1 and 6.[@tapelift] Six of 95 primary profiles failed their post-array screen. We kept 89 main and 19 validation profiles and excluded the five reduced-tape profiles. We removed the design suffix from each CpG identifier, averaged duplicate measurements within a CpG and retained probes observed in at least 95\% of eligible donors in the relevant series. A sensitivity analysis used single-design probes only. We also used the study's high-confidence list from Supplementary Table 3. The primary panel had 13,537 identifiers in 9,455 windows. We retained the original reference cutoffs. The number of measured windows in an individual ranged from 1,887 to 1,924 in the upper group and 1,924 to 1,981 in the lower group. For distance comparisons we required complete probe measurements, leaving 11,989 probes in 8,332 windows for the main series.
+
+For GSE90124 we linked the processed 450K matrix and the unnormalised file using the deposited sample descriptions. There were 21,357 eligible probes in 15,124 windows. We used age at biopsy. The public records supplied 234 distinct family identifiers among the 322 profiles. These imply 88 shared identifiers, one fewer than the 89 twin pairs described in the publication.[@roos] We retained the recorded identifiers, estimated cluster-robust intervals with the usual finite-sample multiplier $G(n-1)/[(G-1)(n-k)]$ for $G$ families, $n$ observations and $k$ coefficients and used $G-1$ degrees of freedom. We repeated the fit with the first listed sample per family. We also tested cg16867657 separately as a positive control for an age association in each new dataset.
+
+We required complete observations for the same CpG identifiers across all series and kept the original rankings. At 100 kb we checked probe coverage by matrix. For the post hoc matching analysis we maximised the number of strict upper–lower pairs without replacement, then minimised total absolute differences in gene distance. We tested 1, 5 and 10 kb tolerances with and without matching chromosome. All six variants are archived. We dropped singleton slides before computing leverage. Restriction by age and sex was exploratory. For independent studies we subtracted slopes, summed variances and used Welch–Satterthwaite degrees of freedom based on the residual or cluster degrees of freedom.
+
+## Restrictions on genomic context
+
+On the common and original panels we first required 1,000 bases in Roadmap E127 state 15. The strict filter excluded ambiguous sequence and blacklist overlap within 50 kb and central overlap with NHEK peaks for polymerase II, CTCF, H2A.Z, H3K4me1, H3K4me3, H3K27ac, H3K36me3, H3K79me2 and H3K9ac. The final restriction excluded any gene body within 50 kb. Retention was the fraction of each strict group surviving this last restriction. We repeated the comparison in 12,372 eligible windows on the autosomal reference grid, of which 6,780 passed the strict filter. We repeated the tail counts after omitting each autosome, without resetting thresholds. After examining the 50 kb result, we computed the shortest gap from either window edge to a gene body on the same chromosome and tabulated retention from 10 to 250 kb. We considered a missing comparison group a loss of support. No age slope was assigned to an empty group.
+
+For the gene mask we excluded each 1 kb histone bin that overlapped any part of an annotated gene. At least ten of the 90 bins remained for every window. The reflected mask omitted the same offsets on the opposite flank, which could also contain genes. We retained the original signal normalisation constants and recalculated fifths for each masked ranking across all 16,170 windows. The unmasked rankings remained fixed in all other filtering analyses. We assessed changes in slope using within-donor differences. The reference filters and cohort comparisons are exploratory.
+
+## Neighbour masking
+
+For each member of each 1–50 kb pair, we removed from its 6–50 kb reference the bins within five kilobases of the other member, including that member's bin. The control reflected the removed bins around the focal centre. Both sides of the pair underwent the same calculation. We recomputed the two log signals on the remaining bins and mapped the difference to the original 16,170-window fractional rank scale by its empirical midrank, with the original signal normalisers. We also examined zero and two flanking bins, 6–45 kb pairs and log differences without ranking. We formed all mask comparisons within people before fitting the age slopes. The reference, masks and scores do not use donor ages.
+
+## Donor-level analysis
+
+For the primary age analyses we fitted linear regressions on age in decades with an intercept per slide. Except in the family-clustered fits, we used HC3 heteroscedasticity-consistent intervals with residual degrees of freedom. The position model added eleven indicators for the twelve positions. The technical sensitivity included normalisation and background summaries from both colours, medians of both probe intensities and the low-bead fraction. Continuous age slopes summarise cross-sectional gradients. Bisulphite signals do not resolve 5-methylcytosine from 5-hydroxymethylcytosine.[@hydro] The gap is a relative quantity, so its slope need not represent absolute loss in either fifth.
+
+For each of 49,999 draws we permuted age within slide, retained the same permutation for all four planned endpoints and calculated the maximum absolute slope standardised by its permutation standard deviation. We added one to numerator and denominator for the Monte Carlo probabilities. Tests are two-sided. The adjustment covers those four endpoints within each reported series, not the discovery search, alternative processing choices or subsequent spatial analyses.
+
+Window regressions used standardised ranks, chromosome centring and adjustment for input, prior methylation, surrounding gene fraction, GC, isolated WCGW fraction, type I fraction, number of probes, CpG count and density stratum. We added quadratic terms for ranked input, prior methylation, CpG count and GC. The two-mark model included both individual ranks. On the 7,401 common windows we repeated this model with probe counts and type fractions recalculated on the shared panel. We adjusted for slide and sex in the forehead series and for slide and position in the blister and abdominal series. The joint model included $K$ and five-mark ranks and their interactions with the indicator for 3–10 CpGs. We estimated coefficients separately for every donor before testing their association with age. The same-window analysis recomputed the gap using each probe type separately, keeping both the ranking and the coordinates fixed.
+
+## Comparing neighbours
+
+Let $x_i$ be the fractional rank of $K$ multiplied by $\sqrt{12}$, approximately unit standard deviation, and $y_{di}$ be donor $d$’s methylation percentage in window $i$. For a distance band $B$, we used all unordered same-chromosome pairs with starting coordinates separated by a distance in the band and calculated
+\[
+ b_d(B)=\frac{\sum_{(i,j)\in B}(x_i-x_j)(y_{di}-y_{dj})}
+ {\sum_{(i,j)\in B}(x_i-x_j)^2}.
+\]
+We then regressed $b_d$ on age. To compare bands we subtracted the two donor slopes before regression. Repeated use of a window creates no additional donors. Densely assayed regions contribute more pairs. We checked chromosome membership and both distance bounds for every pair and repeated the combined calculation omitting each autosome in turn.
+
+The complementary block analysis subtracted the mean rank within each block before fitting donor slopes, without restandardising residual ranks. For the radius comparison we extracted the 101 one-kilobase bins around every centre from both original tracks, recomputed $K$ at outer radii 10 through 50 kb, held $\mu_m$ fixed and reranked the windows at each radius. The 50 kb reconstruction agreed with the original balance to within $1.2\times10^{-8}$. Intervals across distances are pointwise. We did not estimate a change point.
+
+For the post hoc translation test, the centre of the excluded segment moved in 1 kb steps from $-45$ to $+45$ kb. We recalculated ranks over the full reference set for each offset. For each donor we subtracted the mean coefficient at absolute offsets of 11–45 kb from the coefficient at zero before fitting the age model. In chromosome deletions we kept the reference ranks fixed.
+
+For the algebraic split, each mark's normalised mean $x$ equals the sum over all bins divided by 90 less the central sum divided by 90. We multiplied both parts of each pair difference by the same ratio $\Delta L_m/\Delta x$ (the derivative for equal values), subtracted marks and multiplied both parts by the observed ratio of rank difference to $\Delta K$. We assigned zero to tied balances. Substituting these two terms separately into the numerator of the donor regression and keeping the original denominator preserves additivity through the age regression. This attribution depends on the specified split and has no causal interpretation.
+
+# Data availability
+
+Source data comprise GSE51954 and GSE52972 (discovery), E-MTAB-4385 (forearm), GSE304036 (forehead) and GSE90124 (abdominal skin). The archive includes manifests, derived intensities, reference measurements, donor scores, analysis code and figure sources. 
+
+# Code availability
+
+The slide, coverage and matching checks use \texttt{blister\_checks.py}, \texttt{probe\_selection.py} and \texttt{distance\_matching.py}. The related mouse analysis supplies the five-mark coefficients and examines different biological contrasts. All H3K9 rankings use human reference profiles. A companion analysis examines probe missingness across studies and excludes this panel from its principal test. The accompanying measurement audit includes \texttt{adult.py}, \texttt{move.py}, \texttt{chrom.py} and the figure script.
+
+# Funding
+
+This work received no external funding.
+
+# Competing interests
+
+The authors declare no competing interests.
+
+# Use of computational assistance
+
+OpenAI Codex assisted with literature retrieval, analysis code, numerical checks, figure production and manuscript drafting.

@@ -1,0 +1,33 @@
+number	key	doi	title
+1	gron	10.1371/journal.pgen.1000971	Aging and chronic sun exposure cause distinct epigenetic changes in human skin.
+2	vandiver	10.1186/s13059-015-0644-y	Age and sun exposure-related widespread genomic blocks of hypomethylation in nonmalignant skin.
+3	borm	10.1111/acel.12470	Reduced DNA methylation patterning and transcriptional connectivity define human skin aging.
+4	furt	10.1093/eep/dvag025	Epigenetic changes differentiate between endogenous ageing and photoageing in skin and can detect sun-protection factor cream effects in a 5-month interventional study.
+5	shore	10.1186/s13148-026-02230-w	Epigenetic clocks can differentiate between exogenous and endogenous skin ageing.
+6	barski	10.1016/j.cell.2007.05.009	High-resolution profiling of histone methylations in the human genome.
+7	rosenfeld	10.1186/1471-2164-10-143	Determination of enriched histone modifications in non-genic portions of the human genome.
+8	suzuki	10.1101/gr.116509.110	Late-replicating heterochromatin is characterized by decreased cytosine methylation in the human genome.
+9	zhou	10.1038/s41588-018-0073-4	DNA methylation loss in late-replicating domains is linked to mitotic cell division.
+10	endicott	10.1038/s41467-022-34268-8	Cell division drives DNA methylation loss in late-replicating domains in primary human cells.
+11	universal	10.1038/s43587-023-00462-6	Universal DNA methylation age across mammalian tissues.
+12	position	10.2217/epi-2017-0105	Positional effects revealed in Illumina methylation array and the impact on analysis.
+13	arrays	10.1093/nar/gkw967	Comprehensive characterization, annotation and innovative use of Infinium DNA methylation BeadChip probes.
+14	minfi	10.1093/bioinformatics/btu049	Minfi: a flexible and comprehensive Bioconductor package for the analysis of Infinium DNA methylation microarrays.
+15	tapelift	10.1038/s41698-026-01302-7	Non-invasive epidermis sampling for DNA methylation-based prediction of skin cancer phenotypes.
+16	roos	10.1016/j.jid.2016.11.029	Higher Nevus Count Exhibits a Distinct DNA Methylation Signature in Healthy Human Skin: Implications for Melanoma.
+17	bacalini	10.1093/gerona/glw185	Systemic Age-Associated DNA Hypermethylation of ELOVL2 Gene: In Vivo and In Vitro Evidences of a Cell Replication Process.
+18	long	10.1016/j.bpj.2017.08.019	DNA Methylation Landscape Reflects the Spatial Organization of Chromatin in Different Cells.
+19	multi	10.1038/nmeth.2924	Multiscale representation of genomic signals.
+20	bai	10.1038/s41467-026-73308-5	H3K9me3 controls epidermis morphogenesis by regulating RNA Pol II dynamics at developmental promoters and enhancers.
+21	h2aj	10.1038/s41514-021-00060-z	Human skin aging is associated with increased expression of the histone variant H2A.J in the epidermis.
+22	chiprx	10.1016/j.celrep.2014.10.018	Quantitative ChIP-Seq normalization reveals global modulation of the epigenome.
+23	kaur	10.1186/s43682-023-00021-5	Comprehensive Evaluation of The Infinium Human MethylationEPIC v2 BeadChip.
+24	gencode	10.1093/nar/gkaa1087	GENCODE 2021.
+25	black	10.1038/s41598-019-45839-z	The ENCODE Blacklist: Identification of Problematic Regions of the Genome.
+26	roadmap	10.1038/nature14248	Integrative analysis of 111 reference human epigenomes.
+27	encode	10.1038/nature11247	An integrated encyclopedia of DNA elements in the human genome.
+28	camacho	10.1038/s44320-026-00195-9	Convergence of aging- and rejuvenation-related epigenetic alterations on PRC2 targets.
+29	bmal	10.1038/s43587-026-01192-1	Noncircadian BMAL1-YAP activity amplifies persistent inflammation in aged epidermis.
+30	cowley	10.1126/science.adz6830	Distinctive DNA sequence features define epigenetic longevity of inflammatory memory.
+31	smooth	10.1186/gb-2012-13-10-r83	BSmooth: from whole genome bisulfite sequencing reads to differentially methylated regions.
+32	hydro	10.1371/journal.pone.0008888	The behaviour of 5-hydroxymethylcytosine in bisulfite sequencing.
