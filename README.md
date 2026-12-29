@@ -2,7 +2,7 @@
 
 Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
 
-**[Read the paper (PDF)](Genomic%20distance%20and%20window%20selection%20shape%20associations%20between%20H3K9%20reference%20profiles%20and%20methylation%20in%20ageing%20human%20skin.pdf)** · [Zenodo DOI](https://doi.org/10.5281/zenodo.25697276) · [Editable manuscript](manuscript/Human.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/human-skin-h3k9-ageing/releases/tag/preprint-2026-12-29)
+**[Read the paper (PDF)](Genomic%20distance%20and%20window%20selection%20shape%20associations%20between%20H3K9%20reference%20profiles%20and%20methylation%20in%20ageing%20human%20skin.pdf)** · [Zenodo DOI](https://doi.org/10.5281/zenodo.25697276) · [Editable manuscript](manuscript/Human.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/human-skin-h3k9-ageing/releases/tag/preprint-2026-12-29-disclosure)
 
 ## Abstract
 
@@ -10,8 +10,16 @@ Does the chromatin environment of a genomic region help predict how its DNA meth
 
 ## Files
 
-The 20-page paper includes Methods and 34 references. The manuscript directory contains all typesetting inputs. The release includes the PDF, a standalone manuscript ZIP and SHA-256 checksums. The manuscript archive is for rebuilding the article. It does not include participant data or a numerical analysis archive.
+The 20-page paper includes Methods and 34 references. The manuscript directory contains all typesetting inputs. The release includes the PDF, a standalone manuscript ZIP and SHA-256 checksums. The manuscript archive is for rebuilding the article. It excludes participant-level measurements.
 
 ## Licence
 
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+
+## AI disclosure
+
+OpenAI Codex assisted with literature retrieval, analysis code, numerical checks, figure production and manuscript drafting.
+
+## Supporting materials
+
+The ZIP includes selected analysis scripts and aggregate results. The complete numerical pipeline, project dependencies and processed input matrices are outside this release.
