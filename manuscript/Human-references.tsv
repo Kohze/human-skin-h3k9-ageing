@@ -31,3 +31,5 @@ number	key	doi	title
 30	cowley	10.1126/science.adz6830	Distinctive DNA sequence features define epigenetic longevity of inflammatory memory.
 31	smooth	10.1186/gb-2012-13-10-r83	BSmooth: from whole genome bisulfite sequencing reads to differentially methylated regions.
 32	hydro	10.1371/journal.pone.0008888	The behaviour of 5-hydroxymethylcytosine in bisulfite sequencing.
+33	gs10	10.5281/zenodo.25697274	Spatial averaging changes how sequence and chromatin predict methylation differences in mouse skin
+34	gs8	10.5281/zenodo.25697278	Cell-line detection scores predict missing DNA methylation measurements in epidermis and archived lymphoid tissue

@@ -31,3 +31,5 @@ bacalini	10.1093/gerona/glw185	27672102	Systemic Age-Associated DNA Hypermethyla
 rosenfeld	10.1186/1471-2164-10-143	19335899	Determination of enriched histone modifications in non-genic portions of the human genome.	Rosenfeld JA, Wang Z, Schones DE, Zhao K, DeSalle R, Zhang MQ.	BMC Genomics	2009	10	143
 suzuki	10.1101/gr.116509.110	21957152	Late-replicating heterochromatin is characterized by decreased cytosine methylation in the human genome.	Suzuki M, Oda M, Ramos MP, Pascual M, Lau K, Stasiek E et al.	Genome Res	2011	21	1833-1840
 kaur	10.1186/s43682-023-00021-5	38455390	Comprehensive Evaluation of The Infinium Human MethylationEPIC v2 BeadChip.	Kaur D, Lee SM, Goldberg D, Spix NJ, Hinoue T, Li HT et al.	Epigenetics Commun	2023	3	6
+gs10	10.5281/zenodo.25697274		Spatial averaging changes how sequence and chromatin predict methylation differences in mouse skin	Gounder R, Schmidt S	Zenodo preprint	2026		
+gs8	10.5281/zenodo.25697278		Cell-line detection scores predict missing DNA methylation measurements in epidermis and archived lymphoid tissue	Gounder R, Schmidt S	Zenodo preprint	2026		
